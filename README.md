@@ -209,6 +209,8 @@ Use the auto-routing endpoint (`/v1`, routes by model name) or a provider-specif
 | Google Gemini | `http://localhost:8787/google/v1` | `http://localhost:8787/google` |
 | DeepSeek | `http://localhost:8787/deepseek/v1` | `http://localhost:8787/deepseek` (Anthropic format) |
 | Mistral · xAI Grok · Groq · OpenRouter · Together · Fireworks · Cerebras · Perplexity · Cohere · Qwen | `http://localhost:8787/<id>/v1` | — |
+| Cheaper Inference | `http://localhost:8787/cheaper-inference/v1` | `http://localhost:8787/cheaper-inference` (Anthropic format) |
+| FreeAI | `http://localhost:8787/freeai/v1` (Chat Completions) | — |
 | Moonshot Kimi · Z.ai GLM | `http://localhost:8787/<id>/v1` | `http://localhost:8787/<id>` (Anthropic format) |
 | Azure OpenAI · any OpenAI-compatible gateway or aggregator | `http://localhost:8787/custom/v1` | `http://localhost:8787/custom` (if it offers `/v1/messages`) |
 | Ollama · LM Studio · vLLM (local) | `http://localhost:8787/ollama/v1` … | — |

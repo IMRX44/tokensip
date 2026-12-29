@@ -61,6 +61,10 @@ export const DEFAULT_PRICES: Record<string, ModelPrice> = {
   "mistral-medium": { input: 0.4, output: 2 },
   "mistral-small": { input: 0.1, output: 0.3 },
   codestral: { input: 0.3, output: 0.9 },
+  // FreeAI Auto routes
+  "auto/chat:free": { input: 0, output: 0 },
+  "auto/coding:free": { input: 0, output: 0 },
+  "auto/reasoning:free": { input: 0, output: 0 },
   // Groq-hosted open models
   "llama-3.3-70b-versatile": { input: 0.59, output: 0.79 },
   "llama-3.1-8b-instant": { input: 0.05, output: 0.08 },

@@ -10,13 +10,19 @@
 | `/{provider}/v1/...` | OpenAI format | that provider |
 | `/anthropic/v1/messages` | Anthropic | Anthropic |
 | `/google/v1beta/...` | Gemini | Google |
-| `/{provider}/v1/messages` | Anthropic format | providers that offer it (DeepSeek, Kimi, GLM) |
+| `/{provider}/v1/messages` | Anthropic format | providers that offer it (DeepSeek, Kimi, GLM, Cheaper Inference) |
 | `/p/{provider-or-record-id}/...` | any | explicit provider record |
 
 Provider ids: `openai`, `anthropic`, `google`, `azure-openai`, `deepseek`,
 `mistral`, `xai`, `groq`, `openrouter`, `together`, `fireworks`, `cerebras`,
 `perplexity`, `cohere`, `moonshot`, `zai`, `qwen`, `ollama`, `lmstudio`,
-`vllm`, `custom`.
+`vllm`, `cheaper-inference`, `freeai`, `custom`.
+
+Use `/cheaper-inference/v1/chat/completions` or `/cheaper-inference/v1/messages`
+to select Cheaper Inference for a model also offered by another provider.
+For FreeAI, send Chat Completions to `/freeai/v1/chat/completions` with
+`auto/chat:free`, `auto/coding:free` or `auto/reasoning:free`.
+Neither preset adds model-name matching rules.
 
 Authentication: `Authorization: Bearer <key>`, `x-api-key: <key>`,
 `x-goog-api-key: <key>` or `?key=<key>` — whatever your SDK sends. Errors come
