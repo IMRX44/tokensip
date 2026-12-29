@@ -83,4 +83,6 @@ export const ENV_PROVIDER_KEYS: Record<string, string[]> = {
   moonshot: ["MOONSHOT_API_KEY"],
   zai: ["ZAI_API_KEY"],
   qwen: ["DASHSCOPE_API_KEY"],
+  "cheaper-inference": ["CHEAPER_INFERENCE_API_KEY"],
+  freeai: ["FREEAI_API_KEY"],
 };

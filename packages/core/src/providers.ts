@@ -112,6 +112,23 @@ export const PROVIDERS: ProviderPreset[] = [
     keyUrl: "https://openrouter.ai/keys",
   },
   {
+    id: "cheaper-inference",
+    name: "Cheaper Inference",
+    surfaces: {
+      openai: { baseUrl: "https://api.cheaperinference.com/v1", auth: "bearer" },
+      anthropic: { baseUrl: "https://api.cheaperinference.com", auth: "x-api-key" },
+    },
+    docsUrl: "https://www.cheaperinference.com/api-reference",
+    keyUrl: "https://www.cheaperinference.com/dashboard/keys",
+  },
+  {
+    id: "freeai",
+    name: "FreeAI",
+    surfaces: oa("https://www.freeai.com/api/v1"),
+    docsUrl: "https://www.freeai.com/docs",
+    keyUrl: "https://www.freeai.com/settings/api",
+  },
+  {
     id: "together",
     name: "Together AI",
     surfaces: oa("https://api.together.xyz/v1"),

@@ -151,6 +151,9 @@ describe("PriceBook.resolve", () => {
     expect(r.source).toBe(source);
     expect(r.price?.input).toBe(input);
   });
+  it.each(["auto/chat:free", "auto/coding:free", "auto/reasoning:free"])("prices %s at zero", (model) => {
+    expect(book.lookup(model)).toEqual({ input: 0, output: 0 });
+  });
   it("never prices a different tier through a prefix", () => {
     expect(book.resolve("o3-pro").source).toBe("none");
     expect(book.resolve("gpt-4o-audio-preview").source).toBe("none");
